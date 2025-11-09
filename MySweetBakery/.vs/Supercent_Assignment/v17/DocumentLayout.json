@@ -1,0 +1,555 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Supercent_Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\buystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\buystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|c:\\supercent_assignment\\assets\\@scripts\\managers\\contents\\paymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\paymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\contents\\customermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\customermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\movestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\movestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\idlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\idlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\object\\showbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\object\\showbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|c:\\supercent_assignment\\assets\\@scripts\\contents\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|c:\\supercent_assignment\\assets\\@scripts\\managers\\contents\\queuemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\queuemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|c:\\supercent_assignment\\assets\\@scripts\\managers\\core\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\core\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\exitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\exitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\basestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\basestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\core\\resourcemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\core\\resourcemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\contents\\breadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\breadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\core\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\core\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\object\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\object\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|c:\\supercent_assignment\\assets\\@scripts\\contents\\object\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\object\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\object\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\object\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\object\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\object\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\contents\\purchasemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\purchasemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\contents\\moneymanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\contents\\moneymanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\eatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\eatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\core\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\core\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\state\\paystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\state\\paystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\utils\\define.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\utils\\define.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\managers\\core\\poolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\managers\\core\\poolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\ui\\ui_mainscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\ui\\ui_mainscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\ui\\ui_joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\ui\\ui_joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|C:\\Supercent_Assignment\\assets\\@scripts\\contents\\cusomerai\\fsm\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72714D3C-0E24-1E14-AF85-5CB874BB76ED}|Assembly-CSharp.csproj|solutionrelative:assets\\@scripts\\contents\\cusomerai\\fsm\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DataManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\DataManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Core\\DataManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\DataManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Core\\DataManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:50:39.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\Customer.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\Customer.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\Customer.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\Customer.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:10:47.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BuyState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\BuyState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\BuyState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\BuyState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\BuyState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:04:39.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExitState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\ExitState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\ExitState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\ExitState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\ExitState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:35:18.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\CustomerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\CustomerManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\CustomerManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\CustomerManager.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:38:23.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IdleState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\IdleState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\IdleState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\IdleState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\IdleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:16:45.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MoveState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\MoveState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\MoveState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\MoveState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\MoveState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:52:25.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\PaymentManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\PaymentManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\PaymentManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\PaymentManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:40:25.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShowBasket.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\ShowBasket.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Object\\ShowBasket.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\ShowBasket.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Object\\ShowBasket.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwDEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:51:52.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QueueManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\QueueManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\QueueManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\QueueManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\QueueManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:37:12.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Player\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Player\\Player.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Player\\Player.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Player\\Player.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:00:33.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Managers.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Managers.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Managers.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Managers.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Managers.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:37:01.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:59:53.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResourceManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\ResourceManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Core\\ResourceManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\ResourceManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Core\\ResourceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:45:30.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BreadManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\BreadManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\BreadManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\BreadManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\BreadManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:38:39.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Core\\GameManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\GameManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Core\\GameManager.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:01:20.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Money.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Money.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Object\\Money.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Money.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Object\\Money.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:19:59.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Basket.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Basket.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Object\\Basket.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Basket.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Object\\Basket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:58:31.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Cashier.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Cashier.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Object\\Cashier.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Cashier.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Object\\Cashier.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:11:42.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MoneyManger.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\MoneyManger.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\MoneyManger.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\MoneyManger.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\MoneyManger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:38:27.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Table.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Object\\Table.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Object\\Table.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Object\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:20:00.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PurchaseManger.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\PurchaseManger.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Contents\\PurchaseManger.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Contents\\PurchaseManger.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Contents\\PurchaseManger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:36:33.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EatState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\EatState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\EatState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\EatState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\EatState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:28:01.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Core\\UIManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\UIManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Core\\UIManager.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:36:40.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Ex.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Ex.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Ex.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Ex.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Ex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:35:57.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PayState.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\PayState.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\PayState.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\PayState.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\State\\PayState.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:15:26.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Define.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Utils\\Define.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Utils\\Define.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Utils\\Define.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Utils\\Define.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:34:28.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PoolManager.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\PoolManager.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Managers\\Core\\PoolManager.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Managers\\Core\\PoolManager.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Managers\\Core\\PoolManager.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwFMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:37:44.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseController.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseController.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseController.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\CusomerAI\\FSM\\BaseController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAtwCcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:25:57.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UI_Joystick.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\UI\\UI_Joystick.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\UI\\UI_Joystick.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\UI\\UI_Joystick.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\UI\\UI_Joystick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:25:19.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UI_MainScene.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\UI\\UI_MainScene.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\UI\\UI_MainScene.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\UI\\UI_MainScene.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\UI\\UI_MainScene.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:34:18.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\@Scripts\\Contents\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\Supercent_Assignment\\Assets\\@Scripts\\Contents\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\@Scripts\\Contents\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:36:13.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
